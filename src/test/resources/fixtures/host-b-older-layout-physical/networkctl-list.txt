@@ -1,0 +1,23 @@
+IDX LINK        TYPE     OPERATIONAL SETUP
+  1 lo          loopback carrier     unmanaged
+  2 ens1f0np0   ether    enslaved    configured
+  3 eno1        ether    off         unmanaged
+  4 eno2        ether    off         unmanaged
+  5 ens1f1np1   ether    routable    configured
+  6 eno3        ether    off         unmanaged
+  7 eno4        ether    off         unmanaged
+  8 eno5np0     ether    enslaved    configured
+  9 eno6np1     ether    routable    configured
+ 10 bond0       bond     carrier     configured
+ 11 ovs-system  ether    off         unmanaged
+ 12 mgmt        ether    routable    configured
+ 13 democompute ether    off         unmanaged
+ 14 test        ether    off         unmanaged
+ 17 vnet2       ether    enslaved    unmanaged
+ 18 vnet3       ether    enslaved    unmanaged
+ 20 vnet5       ether    enslaved    unmanaged
+ 23 vnet8       ether    enslaved    unmanaged
+ 24 vnet9       ether    enslaved    unmanaged
+ 27 vnet12      ether    enslaved    unmanaged
+
+20 links listed.

@@ -1,0 +1,9 @@
+LINK  SYSTEM-NAME SYSTEM-DESCRIPTION                                   CHASSIS-ID        PORT-ID           PORT-DESCRIPTION CAPS
+ens34 peer-1       Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubunt… 02:00:00:00:00:02 02:00:00:00:00:02 ens34            ..b.r......
+ens34 peer-2       Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubunt… 02:00:00:00:00:01 02:00:00:00:00:01 ens34            ..b.r......
+ens35 peer-1       Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubunt… 02:00:00:00:00:02 02:00:00:00:00:03 ens35            ..b.r......
+
+Capability Flags:
+b - Bridge; r - Router
+
+3 neighbor(s) listed.

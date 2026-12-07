@@ -1,0 +1,100 @@
+// hvm-network-plugin (HVM Network Topology): read-only view of the network inside one HVM cluster for HPE Morpheus.
+// Layout follows the Morpheus plugin generator: Gradle + shadow jar + asset pipeline + morpheus-plugin-gradle.
+// Build with tools/build.sh (needs only Docker), or ./gradlew shadowJar with a local JDK 17.
+
+buildscript {
+	repositories {
+		mavenCentral()
+		maven { url "https://plugins.gradle.org/m2/" }
+	}
+	dependencies {
+		classpath "com.github.johnrengelman:shadow:$shadowVersion"
+		classpath "com.bertramlabs.plugins:asset-pipeline-gradle:$assetPipelineVersion"
+		classpath "com.morpheusdata:morpheus-plugin-gradle:$morphPluginGradleVersion"
+	}
+}
+
+// Morpheus 9.1 and later (owner decision, Dec 7, 2026): compiled against the OLDEST supported Plugin API (1.5.0,
+// Morpheus 9.1), so it can't use anything newer by accident. tools/build.sh repeats the tests against newer APIs.
+ext.morphPluginApiVersion = '1.5.0'
+ext.testApiVersion = (project.findProperty('testApiVersion') ?: morphPluginApiVersion).toString()
+if (testApiVersion != morphPluginApiVersion) {
+	layout.buildDirectory = layout.projectDirectory.dir("build/api-${testApiVersion}")
+}
+
+apply plugin: 'java'
+apply plugin: 'groovy'
+apply plugin: 'com.github.johnrengelman.shadow'
+apply plugin: 'asset-pipeline'
+apply plugin: 'com.morpheusdata.morpheus-plugin-gradle'
+
+group = 'io.github.grahamfairbank'
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_11
+	targetCompatibility = JavaVersion.VERSION_11
+}
+
+repositories {
+	mavenCentral()
+}
+
+configurations {
+	provided
+}
+
+dependencies {
+	// Supplied by Morpheus at runtime: never bundled into the plugin jar.
+	provided "com.morpheusdata:morpheus-plugin-api:$morphPluginApiVersion"
+	provided "org.codehaus.groovy:groovy:$groovyVersion"
+	provided "org.codehaus.groovy:groovy-json:$groovyVersion"
+	provided "io.reactivex.rxjava3:rxjava:3.1.7"
+	provided "org.slf4j:slf4j-api:$slf4jVersion"
+
+	testImplementation "com.morpheusdata:morpheus-plugin-api:$testApiVersion"
+	testImplementation "org.codehaus.groovy:groovy:$groovyVersion"
+	testImplementation "org.codehaus.groovy:groovy-json:$groovyVersion"
+	testImplementation "io.reactivex.rxjava3:rxjava:3.1.7"
+	testImplementation "org.spockframework:spock-core:$spockVersion"
+	testImplementation "jakarta.servlet:jakarta.servlet-api:6.0.0"
+	testRuntimeOnly "org.slf4j:slf4j-simple:$slf4jVersion"
+}
+
+sourceSets {
+	main {
+		compileClasspath += configurations.provided
+	}
+}
+
+assets {
+	packagePlugin = false
+}
+
+jar {
+	manifest {
+		attributes(
+			'Plugin-Class': 'io.github.grahamfairbank.hvmnetwork.HvmNetworkPlugin',
+			'Plugin-Version': project.version,
+			'Morpheus-Name': 'HVM Network Topology',
+			'Morpheus-Organization': 'hvm-network community project',
+			'Morpheus-Code': 'hvm-network',
+			'Morpheus-Description': 'Unofficial community plugin, not an HPE product and not supported by HPE. Read-only view of the network inside an HVM cluster: VLANs, hosts, uplinks, physical ports and VMs.',
+			'Morpheus-Logo': 'assets/hvm-network.svg',
+			'Morpheus-Logo-Dark': 'assets/hvm-network.svg',
+			'Morpheus-Labels': 'Plugin, Network, HVM, Tab',
+			'Morpheus-Min-Appliance-Version': '9.0.0'
+		)
+	}
+}
+
+tasks.withType(com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar) {
+	archiveClassifier.set('')
+	archiveBaseName.set('hvm-network-plugin')
+}
+
+test {
+	useJUnitPlatform()
+	testLogging { exceptionFormat = 'full' }
+}
+
+tasks.assemble.dependsOn tasks.shadowJar

@@ -1,0 +1,4 @@
+/usr/sbin/ethtool
+/usr/bin/tcpdump
+/usr/bin/networkctl
+/usr/bin/ovs-vsctl

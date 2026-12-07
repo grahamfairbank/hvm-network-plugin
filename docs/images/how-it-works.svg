@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How HVM Network Topology works</title>
+  <desc id="d">A user opens the Network topology tab on an HVM cluster page in HPE Morpheus. The plugin script asks the plugin's routes for the cluster's inventory and for a link-state reading from each HVM host. The plugin reads inventory from Morpheus and runs one fixed read-only command on each host through the Morpheus agent, then the script draws the result.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#425563"/></marker>
+    <style>
+      .h{font-size:30px;font-weight:700;fill:#1a1a1a}
+      .sub{font-size:17px;fill:#425563}
+      .box{fill:#fff;stroke:#425563;stroke-width:2}
+      .zone{fill:#f3f6f7;stroke:#c9d1d6;stroke-width:1.5}
+      .zt{font-size:15px;font-weight:700;fill:#425563;letter-spacing:.5px}
+      .bt{font-size:17px;font-weight:700;fill:#1a1a1a}
+      .bs{font-size:14px;fill:#333}
+      .num{fill:#01a982}
+      .nt{font-size:15px;font-weight:700;fill:#fff}
+      .lbl{font-size:13.5px;fill:#1a1a1a}
+      .ln{stroke:#425563;stroke-width:2;fill:none}
+      .dash{stroke-dasharray:6 5}
+      .note{font-size:13.5px;fill:#425563}
+      .ok{fill:#01a982}
+    </style>
+  </defs>
+  <rect width="1200" height="720" fill="#fff"/>
+  <text x="40" y="52" class="h">How HVM Network Topology works</text>
+  <text x="40" y="82" class="sub">A plugin for HPE Morpheus: which VLANs reach which HVM hosts, over which uplinks and ports, and which VMs sit on them.</text>
+
+  <!-- zones -->
+  <rect x="30" y="110" width="250" height="520" rx="10" class="zone"/>
+  <text x="50" y="138" class="zt">BROWSER</text>
+  <rect x="300" y="110" width="560" height="520" rx="10" class="zone"/>
+  <text x="320" y="138" class="zt">MORPHEUS MANAGER (the plugin runs inside it)</text>
+  <rect x="880" y="110" width="290" height="520" rx="10" class="zone"/>
+  <text x="900" y="138" class="zt">HVM CLUSTER</text>
+
+  <!-- browser -->
+  <rect x="50" y="160" width="210" height="110" rx="8" class="box"/>
+  <text x="66" y="190" class="bt">Three tabs</text>
+  <text x="66" y="214" class="bs">"Network topology" on cluster</text>
+  <text x="66" y="236" class="bs">(+ compare), host and VM</text>
+  <text x="66" y="256" class="bs">(Read; own tenant only)</text>
+  <rect x="50" y="300" width="210" height="130" rx="8" class="box"/>
+  <text x="66" y="330" class="bt">hvm-network.js</text>
+  <text x="66" y="354" class="bs">fills the tab from the</text>
+  <text x="66" y="374" class="bs">plugin's routes; builds</text>
+  <text x="66" y="394" class="bs">text only; reads Host Profile</text>
+  <text x="66" y="414" class="bs">status as the user (#304)</text>
+
+  <!-- manager -->
+  <rect x="320" y="160" width="250" height="110" rx="8" class="box"/>
+  <text x="336" y="190" class="bt">Tab + script loader</text>
+  <text x="336" y="214" class="bs">render an empty shell at</text>
+  <text x="336" y="236" class="bs">once: the page never waits</text>
+  <rect x="320" y="300" width="250" height="130" rx="8" class="box"/>
+  <text x="336" y="330" class="bt">Plugin routes</text>
+  <text x="336" y="354" class="bs">/topology /compare /hostPorts</text>
+  <text x="336" y="374" class="bs">/vmPath /read; POST /blink</text>
+  <text x="336" y="394" class="bs">/capture (Operate, CSRF);</text>
+  <text x="336" y="414" class="bs">permission, then tenant</text>
+  <rect x="600" y="160" width="240" height="145" rx="8" class="box"/>
+  <text x="616" y="190" class="bt">Inventory reader</text>
+  <text x="616" y="214" class="bs">hosts, interfaces, networks</text>
+  <text x="616" y="234" class="bs">+ VLAN IDs, VMs + NICs,</text>
+  <text x="616" y="254" class="bs">virtual switches + uplinks</text>
+  <text x="616" y="274" class="bs">(9.1); kept up to 15 min, renewed</text>
+  <text x="616" y="292" class="bs">in the background after 1 min</text>
+  <rect x="600" y="320" width="240" height="150" rx="8" class="box"/>
+  <text x="616" y="350" class="bt">Host reader</text>
+  <text x="616" y="374" class="bs">fixed commands; one snapshot</text>
+  <text x="616" y="394" class="bs">per host, 1-minute cache;</text>
+  <text x="616" y="414" class="bs">captures + blink on own pool,</text>
+  <text x="616" y="434" class="bs">audit-logged; root via sudo -n</text>
+  <rect x="320" y="470" width="250" height="140" rx="8" class="box"/>
+  <text x="336" y="500" class="bt">Morpheus data</text>
+  <text x="336" y="524" class="bs">clusters, servers, networks,</text>
+  <text x="336" y="544" class="bs">virtual switches</text>
+  <text x="336" y="568" class="bs">Host Profile compliance via</text>
+  <text x="336" y="588" class="bs">Morpheus's own API (as user)</text>
+  <rect x="600" y="500" width="240" height="110" rx="8" class="box"/>
+  <text x="616" y="530" class="bt">Morpheus agent</text>
+  <text x="616" y="554" class="bs">the connection Morpheus</text>
+  <text x="616" y="574" class="bs">already has to each host</text>
+  <text x="616" y="594" class="bs">(user morpheus-node)</text>
+
+  <!-- hosts -->
+  <rect x="900" y="160" width="250" height="200" rx="8" class="box"/>
+  <text x="916" y="190" class="bt">HVM host (x N)</text>
+  <text x="916" y="216" class="bs">ports, bonds (LACP state),</text>
+  <text x="916" y="236" class="bs">hvmbr / Open vSwitch bridges</text>
+  <text x="916" y="266" class="bs">Snapshot: link, speed, bonds,</text>
+  <text x="916" y="288" class="bs">ethtool (driver, cable), lldpd,</text>
+  <text x="916" y="308" class="bs">networkctl lldp</text>
+  <text x="916" y="336" class="note">On demand: capture, blink light</text>
+  <rect x="900" y="390" width="250" height="100" rx="8" class="box"/>
+  <text x="916" y="420" class="bt">VMs</text>
+  <text x="916" y="444" class="bs">virtual NICs on VLANs</text>
+  <text x="916" y="466" class="bs">(from Morpheus inventory)</text>
+  <rect x="900" y="520" width="250" height="90" rx="8" class="box" stroke-dasharray="6 5"/>
+  <text x="916" y="550" class="bt">Corporate network</text>
+  <text x="916" y="574" class="bs">switches: named on a port</text>
+  <text x="916" y="594" class="bs">from LLDP or CDP, where heard</text>
+
+  <!-- flows -->
+  <path d="M260 215 H320" class="ln" marker-end="url(#a)"/>
+  <path d="M155 270 V300" class="ln" marker-end="url(#a)"/>
+  <path d="M260 365 H320" class="ln" marker-end="url(#a)"/>
+  <path d="M570 335 C585 300 585 240 600 225" class="ln" marker-end="url(#a)"/>
+  <path d="M720 290 V300 C720 300 520 300 470 470" class="ln dash" marker-end="url(#a)"/>
+  <path d="M570 395 H600" class="ln" marker-end="url(#a)"/>
+  <path d="M720 470 V500" class="ln" marker-end="url(#a)"/>
+  <path d="M840 555 C870 555 870 300 900 300" class="ln" marker-end="url(#a)"/>
+  <path d="M320 410 H290 V410 H260" class="ln" marker-end="url(#a)"/>
+
+  <!-- numbers -->
+  <circle cx="290" cy="200" r="13" class="num"/><text x="285" y="205" class="nt">1</text>
+  <circle cx="290" cy="350" r="13" class="num"/><text x="285" y="355" class="nt">2</text>
+  <circle cx="588" cy="262" r="13" class="num"/><text x="583" y="267" class="nt">3</text>
+  <circle cx="585" cy="410" r="13" class="num"/><text x="580" y="415" class="nt">4</text>
+  <circle cx="870" cy="440" r="13" class="num"/><text x="865" y="445" class="nt">5</text>
+  <circle cx="290" cy="425" r="13" class="num"/><text x="285" y="430" class="nt">6</text>
+
+  <!-- legend -->
+  <text x="40" y="660" class="lbl"><tspan font-weight="700">1</tspan> Open the tab: Morpheus shows an empty shell.  <tspan font-weight="700">2</tspan> The script asks the plugin's routes.  <tspan font-weight="700">3</tspan> The plugin reads inventory from Morpheus.</text>
+  <text x="40" y="684" class="lbl"><tspan font-weight="700">4</tspan> It runs one fixed snapshot per host  <tspan font-weight="700">5</tspan> through the Morpheus agent.  <tspan font-weight="700">6</tspan> The script draws lanes, hosts, ports and VMs, with each reading's age.</text>
+  <text x="40" y="708" class="note">Unofficial community plugin, not an HPE product. It changes no host or network setting; the only action is a 60-second port light. v0.2, Dec 7, 2026.</text>
+</svg>

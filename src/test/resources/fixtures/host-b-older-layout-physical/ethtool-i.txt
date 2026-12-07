@@ -1,0 +1,4 @@
+driver: i40e
+version: 6.8.0-117-generic
+firmware-version: 11.1.7
+expansion-rom-version:

@@ -1,0 +1,3 @@
+ens34 up 10000 Mb
+ens35 up 10000 Mb
+ens38 down  Mb

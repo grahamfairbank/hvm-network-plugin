@@ -1,0 +1,8 @@
+eno1 down  Mb
+eno2 down  Mb
+eno3 down  Mb
+eno4 down  Mb
+eno5np0 up 10000 Mb
+eno6np1 up 10000 Mb
+ens1f0np0 up 10000 Mb
+ens1f1np1 up 10000 Mb

@@ -1,0 +1,32 @@
+tcpdump: listening on ens39, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+23:00:35.362156 LLDP, length 216
+	Chassis ID TLV (1), length 7
+	  Subtype MAC address (4): 02:00:00:00:00:01
+	Port ID TLV (2), length 7
+	  Subtype MAC address (3): 02:00:00:00:00:02
+	Time to Live TLV (3), length 2: TTL 120s
+	System Name TLV (5), length 5: peer-1
+	System Description TLV (6), length 108
+	  Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64
+	System Capabilities TLV (7), length 4
+	  System  Capabilities [Bridge, WLAN AP, Router, Station Only] (0x009c)
+	  Enabled Capabilities [Bridge, Router] (0x0014)
+	Management Address TLV (8), length 12
+	  Management Address length 5, AFI IPv4 (1): 192.0.2.1
+	  Interface Index Interface Numbering (2): 5
+	Management Address TLV (8), length 24
+	  Management Address length 17, AFI IPv6 (2): fe80::1
+	  Interface Index Interface Numbering (2): 5
+	Port Description TLV (4), length 5: ens39
+	Organization specific TLV (127), length 9: OUI IEEE 802.3 Private (0x00120f)
+	  Link aggregation Subtype (3)
+	    aggregation status [supported, enabled], aggregation port ID 14
+	Organization specific TLV (127), length 9: OUI IEEE 802.3 Private (0x00120f)
+	  MAC/PHY configuration/status Subtype (1)
+	    autonegotiation [none] (0x00)
+	    PMD autoneg capability [unknown] (0x0000)
+	    MAU type unknown (0x0036)
+	End TLV (0), length 0
+1 packet captured
+1 packet received by filter
+0 packets dropped by kernel

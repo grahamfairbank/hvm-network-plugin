@@ -1,0 +1,35 @@
+build/
+.gradle/
+.idea/
+*.iml
+out/
+.DS_Store
+dist/
+upload/
+
+# The handoff zip as received (its contents are unpacked in handoff/)
+*.zip
+
+# Local spike output and raw lab captures (may hold real identifiers; fixtures must be masked first)
+spike/
+fixtures/raw/
+src/test/resources/fixtures/raw/
+
+# Local working notes (not published)
+CLAUDE.md
+docs/lab-*.md
+
+# Credentials and tokens never belong in the repo
+*.env
+.env*
+
+__pycache__/
+*.pyc
+.claude/
+
+# Internal design and build material (kept local, not published)
+handoff/
+docs/mockups/
+docs/spike-*.md
+docs/how-we-built-it.html
+.impeccable/

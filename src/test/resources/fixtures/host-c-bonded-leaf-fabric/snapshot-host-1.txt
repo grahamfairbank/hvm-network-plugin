@@ -1,0 +1,804 @@
+@@links
+ens34 up 10000 Mb
+ens35 up 10000 Mb
+ens38 down  Mb
+ens39 up 10000 Mb
+ens40 up 10000 Mb
+ens41 up 10000 Mb
+ens42 up 10000 Mb
+@@bond hvmup3
+Ethernet Channel Bonding Driver: v7.0.0-31-generic
+
+Bonding Mode: fault-tolerance (active-backup)
+Primary Slave: None
+Currently Active Slave: ens40
+MII Status: up
+MII Polling Interval (ms): 100
+Up Delay (ms): 0
+Down Delay (ms): 0
+Peer Notification Delay (ms): 0
+
+Slave Interface: ens40
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 02:00:00:00:00:01
+Slave queue ID: 0
+
+Slave Interface: ens39
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 02:00:00:00:00:02
+Slave queue ID: 0
+@@bond hvmup4
+Ethernet Channel Bonding Driver: v7.0.0-31-generic
+
+Bonding Mode: IEEE 802.3ad Dynamic link aggregation
+Transmit Hash Policy: layer3+4 (1)
+MII Status: up
+MII Polling Interval (ms): 100
+Up Delay (ms): 0
+Down Delay (ms): 0
+Peer Notification Delay (ms): 0
+
+802.3ad info
+LACP active: on
+LACP rate: fast
+Min links: 0
+Aggregator selection policy (ad_select): stable
+System priority: 65535
+System MAC address: 02:00:00:00:00:03
+Active Aggregator Info:
+	Aggregator ID: 1
+	Number of ports: 1
+	Actor Key: 15
+	Partner Key: 1
+	Partner Mac Address: 00:00:00:00:00:00
+
+Slave Interface: ens42
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 02:00:00:00:00:04
+Slave queue ID: 0
+Aggregator ID: 1
+Actor Churn State: none
+Partner Churn State: churned
+Actor Churned Count: 0
+Partner Churned Count: 1
+details actor lacp pdu:
+    system priority: 65535
+    system mac address: 02:00:00:00:00:03
+    port key: 15
+    port priority: 255
+    port number: 1
+    port state: 79
+details partner lacp pdu:
+    system priority: 65535
+    system mac address: 00:00:00:00:00:00
+    oper key: 1
+    port priority: 255
+    port number: 1
+    port state: 0
+
+Slave Interface: ens41
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 02:00:00:00:00:05
+Slave queue ID: 0
+Aggregator ID: 2
+Actor Churn State: churned
+Partner Churn State: churned
+Actor Churned Count: 1
+Partner Churned Count: 1
+details actor lacp pdu:
+    system priority: 65535
+    system mac address: 02:00:00:00:00:03
+    port key: 15
+    port priority: 255
+    port number: 2
+    port state: 71
+details partner lacp pdu:
+    system priority: 65535
+    system mac address: 00:00:00:00:00:00
+    oper key: 1
+    port priority: 255
+    port number: 1
+    port state: 0
+@@driver ens34
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:02.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens34
+netlink error: Operation not supported
+@@flags ens34
+netlink error: Operation not supported
+@@driver ens35
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:03.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens35
+netlink error: Operation not supported
+@@flags ens35
+netlink error: Operation not supported
+@@driver ens38
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:06.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens38
+netlink error: Operation not supported
+@@flags ens38
+netlink error: Operation not supported
+@@driver ens39
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:07.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens39
+netlink error: Operation not supported
+@@flags ens39
+netlink error: Operation not supported
+@@driver ens40
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:08.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens40
+netlink error: Operation not supported
+@@flags ens40
+netlink error: Operation not supported
+@@driver ens41
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:09.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens41
+netlink error: Operation not supported
+@@flags ens41
+netlink error: Operation not supported
+@@driver ens42
+driver: vmxnet3
+version: 1.9.0.0-k-NAPI
+firmware-version: 
+expansion-rom-version: 
+bus-info: 0000:02:0a.0
+supports-statistics: yes
+supports-test: no
+supports-eeprom-access: no
+supports-register-dump: yes
+supports-priv-flags: no
+@@module ens42
+netlink error: Operation not supported
+@@flags ens42
+netlink error: Operation not supported
+@@lldpd
+active
+{
+  "lldp": [
+    {
+      "interface": [
+        {
+          "name": "ens34",
+          "via": "LLDP",
+          "rid": "4",
+          "age": "23 days, 12:46:24",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:06"
+                }
+              ],
+              "name": [
+                {
+                  "value": "peer-1"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.2"
+                },
+                {
+                  "value": "fe80::1"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "3"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": true
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:06"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "ens34"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens34",
+          "via": "LLDP",
+          "rid": "1",
+          "age": "0 day, 09:11:28",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:07"
+                }
+              ],
+              "name": [
+                {
+                  "value": "peer-2"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.3"
+                },
+                {
+                  "value": "fe80::2"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "5"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": true
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:07"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "ens34"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens35",
+          "via": "LLDP",
+          "rid": "1",
+          "age": "23 days, 22:27:24",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:07"
+                }
+              ],
+              "name": [
+                {
+                  "value": "peer-2"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.3"
+                },
+                {
+                  "value": "fe80::2"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "5"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": true
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:08"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "ens35"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens39",
+          "via": "LLDP",
+          "rid": "27",
+          "age": "0 day, 08:09:04",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:09"
+                }
+              ],
+              "name": [
+                {
+                  "value": "leaf-a"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "HVM lab virtual leaf switch (Linux bridge, isolated fabric)"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.4"
+                },
+                {
+                  "value": "fe80::3"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "4"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": false
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "ifname",
+                  "value": "swp1"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "peer-3 vs-data member"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens40",
+          "via": "LLDP",
+          "rid": "22",
+          "age": "0 day, 08:35:31",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:0a"
+                }
+              ],
+              "name": [
+                {
+                  "value": "leaf-b"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "HVM lab virtual leaf switch (Linux bridge, isolated fabric)"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.5"
+                },
+                {
+                  "value": "fe80::4"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "3"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": false
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "ifname",
+                  "value": "swp1"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "peer-3 vs-data member"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens41",
+          "via": "LLDP",
+          "rid": "27",
+          "age": "0 day, 08:09:04",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:09"
+                }
+              ],
+              "name": [
+                {
+                  "value": "leaf-a"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "HVM lab virtual leaf switch (Linux bridge, isolated fabric)"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.4"
+                },
+                {
+                  "value": "fe80::3"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "4"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": false
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "ifname",
+                  "value": "swp3"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "peer-3 vs-nfs po3"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ens42",
+          "via": "LLDP",
+          "rid": "27",
+          "age": "0 day, 08:09:04",
+          "chassis": [
+            {
+              "id": [
+                {
+                  "type": "mac",
+                  "value": "02:00:00:00:00:09"
+                }
+              ],
+              "name": [
+                {
+                  "value": "leaf-a"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "HVM lab virtual leaf switch (Linux bridge, isolated fabric)"
+                }
+              ],
+              "mgmt-ip": [
+                {
+                  "value": "192.0.2.4"
+                },
+                {
+                  "value": "fe80::3"
+                }
+              ],
+              "mgmt-iface": [
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "4"
+                }
+              ],
+              "capability": [
+                {
+                  "type": "Bridge",
+                  "enabled": true
+                },
+                {
+                  "type": "Router",
+                  "enabled": false
+                },
+                {
+                  "type": "Wlan",
+                  "enabled": false
+                },
+                {
+                  "type": "Station",
+                  "enabled": false
+                }
+              ]
+            }
+          ],
+          "port": [
+            {
+              "id": [
+                {
+                  "type": "ifname",
+                  "value": "swp4"
+                }
+              ],
+              "descr": [
+                {
+                  "value": "peer-3 vs-nfs po3"
+                }
+              ],
+              "ttl": [
+                {
+                  "value": "120"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+@@listener
+LINK  SYSTEM-NAME SYSTEM-DESCRIPTION                                                                                           CHASSIS-ID        PORT-ID           PORT-DESCRIPTION     CAPS
+ens34 peer-2      Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64 02:00:00:00:00:07 02:00:00:00:00:07 ens34                ..b.r......
+ens34 peer-1      Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64 02:00:00:00:00:06 02:00:00:00:00:06 ens34                ..b.r......
+ens35 peer-2      Ubuntu 26.04.1 LTS Linux 7.0.0-31-generic #31-Ubuntu SMP PREEMPT_DYNAMIC Sat Aug  1 04:26:38 UTC 2026 x86_64 02:00:00:00:00:07 02:00:00:00:00:08 ens35                ..b.r......
+ens39 leaf-a      HVM lab virtual leaf switch (Linux bridge, isolated fabric)                                                  02:00:00:00:00:09 swp1              peer-3 vs-data member ..b........
+ens40 leaf-b      HVM lab virtual leaf switch (Linux bridge, isolated fabric)                                                  02:00:00:00:00:0a swp1              peer-3 vs-data member ..b........
+ens41 leaf-a      HVM lab virtual leaf switch (Linux bridge, isolated fabric)                                                  02:00:00:00:00:09 swp3              peer-3 vs-nfs po3     ..b........
+ens42 leaf-a      HVM lab virtual leaf switch (Linux bridge, isolated fabric)                                                  02:00:00:00:00:09 swp4              peer-3 vs-nfs po3     ..b........
+
+Capability Flags:
+b - Bridge; r - Router
+
+7 neighbor(s) listed.
+@@end

@@ -1,0 +1,1 @@
+Cannot identify NIC: Operation not supported

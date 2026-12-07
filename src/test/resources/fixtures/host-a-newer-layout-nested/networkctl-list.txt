@@ -1,0 +1,10 @@
+IDX LINK   TYPE     OPERATIONAL SETUP
+  1 lo     loopback carrier     unmanaged
+  2 ens34  ether    enslaved    configured
+  3 ens35  ether    enslaved    configured
+  4 ens38  ether    off         unmanaged
+  5 hvmbr0 bridge   routable    configured
+  6 hvmbr2 bridge   routable    configured
+  7 vnet0  ether    enslaved    unmanaged
+
+7 links listed.

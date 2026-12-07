@@ -1,0 +1,683 @@
+{
+ "cluster": {
+  "id": 2,
+  "name": "cluster-a"
+ },
+ "hosts": [
+  {
+   "id": 4,
+   "name": "peer-1",
+   "status": "provisioned",
+   "powerState": "on",
+   "internalIp": "192.0.2.1",
+   "interfaces": [
+    {
+     "name": "ens34",
+     "type": "physical",
+     "mac": "02:00:00:00:00:01",
+     "ip": null,
+     "displayOrder": 0,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens35",
+     "type": "physical",
+     "mac": "02:00:00:00:00:02",
+     "ip": "192.0.2.2",
+     "displayOrder": 1,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens38",
+     "type": "physical",
+     "mac": "02:00:00:00:00:03",
+     "ip": null,
+     "displayOrder": 2,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens39",
+     "type": "physical",
+     "mac": "02:00:00:00:00:04",
+     "ip": null,
+     "displayOrder": 6,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens40",
+     "type": "physical",
+     "mac": "02:00:00:00:00:05",
+     "ip": null,
+     "displayOrder": 7,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens41",
+     "type": "physical",
+     "mac": "02:00:00:00:00:06",
+     "ip": null,
+     "displayOrder": 8,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens42",
+     "type": "physical",
+     "mac": "02:00:00:00:00:07",
+     "ip": null,
+     "displayOrder": 9,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr0",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:08",
+     "ip": "192.0.2.1",
+     "displayOrder": 3,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr2",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:09",
+     "ip": "192.0.2.2",
+     "displayOrder": 4,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr3",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:0a",
+     "ip": null,
+     "displayOrder": 10,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr3.30",
+     "type": "vlan",
+     "mac": "02:00:00:00:00:0a",
+     "ip": "192.0.2.3",
+     "displayOrder": 12,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr4.40",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:0b",
+     "ip": "192.0.2.4",
+     "displayOrder": 14,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup3",
+     "type": "bond",
+     "mac": "02:00:00:00:00:0c",
+     "ip": null,
+     "displayOrder": 11,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup4",
+     "type": "bond",
+     "mac": "02:00:00:00:00:0d",
+     "ip": null,
+     "displayOrder": 13,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup4.40",
+     "type": "vlan",
+     "mac": "02:00:00:00:00:0d",
+     "ip": null,
+     "displayOrder": 15,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet0",
+     "type": "standard",
+     "mac": "02:00:00:00:00:0e",
+     "ip": null,
+     "displayOrder": 5,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet2",
+     "type": "standard",
+     "mac": "02:00:00:00:00:0f",
+     "ip": null,
+     "displayOrder": 16,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet3",
+     "type": "standard",
+     "mac": "02:00:00:00:00:10",
+     "ip": null,
+     "displayOrder": 17,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet4",
+     "type": "standard",
+     "mac": "02:00:00:00:00:11",
+     "ip": null,
+     "displayOrder": 18,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "peer-2",
+   "status": "provisioned",
+   "powerState": "on",
+   "internalIp": "192.0.2.5",
+   "interfaces": [
+    {
+     "name": "ens34",
+     "type": "physical",
+     "mac": "02:00:00:00:00:12",
+     "ip": null,
+     "displayOrder": 0,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens35",
+     "type": "physical",
+     "mac": "02:00:00:00:00:13",
+     "ip": "192.0.2.6",
+     "displayOrder": 1,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens38",
+     "type": "physical",
+     "mac": "02:00:00:00:00:14",
+     "ip": null,
+     "displayOrder": 2,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens39",
+     "type": "physical",
+     "mac": "02:00:00:00:00:15",
+     "ip": null,
+     "displayOrder": 7,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens40",
+     "type": "physical",
+     "mac": "02:00:00:00:00:16",
+     "ip": null,
+     "displayOrder": 8,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens41",
+     "type": "physical",
+     "mac": "02:00:00:00:00:17",
+     "ip": null,
+     "displayOrder": 9,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "ens42",
+     "type": "physical",
+     "mac": "02:00:00:00:00:18",
+     "ip": null,
+     "displayOrder": 10,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr0",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:19",
+     "ip": "192.0.2.5",
+     "displayOrder": 3,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr2",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:1a",
+     "ip": "192.0.2.6",
+     "displayOrder": 4,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr3",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:1b",
+     "ip": null,
+     "displayOrder": 11,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr3.30",
+     "type": "vlan",
+     "mac": "02:00:00:00:00:1b",
+     "ip": "192.0.2.7",
+     "displayOrder": 13,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmbr4.40",
+     "type": "bridge",
+     "mac": "02:00:00:00:00:1c",
+     "ip": "192.0.2.8",
+     "displayOrder": 14,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup3",
+     "type": "bond",
+     "mac": "02:00:00:00:00:1d",
+     "ip": null,
+     "displayOrder": 12,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup4",
+     "type": "bond",
+     "mac": "02:00:00:00:00:1e",
+     "ip": null,
+     "displayOrder": 15,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "hvmup4.40",
+     "type": "vlan",
+     "mac": "02:00:00:00:00:1e",
+     "ip": null,
+     "displayOrder": 16,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet2",
+     "type": "standard",
+     "mac": "02:00:00:00:00:1f",
+     "ip": null,
+     "displayOrder": 5,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet5",
+     "type": "standard",
+     "mac": "02:00:00:00:00:20",
+     "ip": null,
+     "displayOrder": 6,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    },
+    {
+     "name": "vnet6",
+     "type": "standard",
+     "mac": "02:00:00:00:00:21",
+     "ip": null,
+     "displayOrder": 17,
+     "networkId": null,
+     "networkName": null,
+     "vlanId": null
+    }
+   ]
+  }
+ ],
+ "networks": [
+  {
+   "id": 1,
+   "name": "Management",
+   "vlanId": 0,
+   "type": "ovsPortGroup",
+   "bridgeName": "hvmbr0",
+   "vswitchName": null,
+   "cidr": "192.0.2.9/24"
+  },
+  {
+   "id": 2,
+   "name": "App (VLAN 101)",
+   "vlanId": 101,
+   "type": "ovsPortGroup",
+   "bridgeName": "hvmbr3",
+   "vswitchName": null,
+   "cidr": "192.0.2.10/24"
+  },
+  {
+   "id": 3,
+   "name": "Database (VLAN 102)",
+   "vlanId": 102,
+   "type": "ovsPortGroup",
+   "bridgeName": "hvmbr3",
+   "vswitchName": null,
+   "cidr": "192.0.2.11/24"
+  },
+  {
+   "id": 4,
+   "name": "DMZ (VLAN 103)",
+   "vlanId": 103,
+   "type": "ovsPortGroup",
+   "bridgeName": "hvmbr3",
+   "vswitchName": null,
+   "cidr": "192.0.2.12/24"
+  },
+  {
+   "id": 5,
+   "name": "Test, no DHCP (VLAN 104)",
+   "vlanId": 104,
+   "type": "ovsPortGroup",
+   "bridgeName": "hvmbr3",
+   "vswitchName": null,
+   "cidr": "192.0.2.13/24"
+  }
+ ],
+ "virtualSwitches": [
+  {
+   "id": 3,
+   "name": "iscsi",
+   "baseType": "iscsi",
+   "bondMode": null,
+   "bridgeMode": "linux-bridge",
+   "bridgeName": "hvmbr2",
+   "uplinkName": "hvmup2",
+   "mtu": 1500,
+   "status": "available",
+   "lacpRate": null,
+   "transmitHashPolicy": null,
+   "segments": [
+    {
+     "trafficType": "data-iscsi",
+     "vlanId": null,
+     "interfaceName": "ens35",
+     "ipAddress": "192.0.2.2",
+     "mtu": null,
+     "ovsBridge": null,
+     "status": "in-sync"
+    }
+   ],
+   "uplinks": [
+    {
+     "serverId": 4,
+     "nic1": "ens35",
+     "nic2": null,
+     "syncStatus": "in-sync"
+    },
+    {
+     "serverId": 5,
+     "nic1": "ens35",
+     "nic2": null,
+     "syncStatus": "in-sync"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "vs-data",
+   "baseType": "general",
+   "bondMode": "active-backup",
+   "bridgeMode": "linux-bridge",
+   "bridgeName": "hvmbr3",
+   "uplinkName": "hvmup3",
+   "mtu": 9000,
+   "status": "available",
+   "lacpRate": null,
+   "transmitHashPolicy": null,
+   "segments": [
+    {
+     "trafficType": "vm",
+     "vlanId": null,
+     "interfaceName": "hvmup3",
+     "ipAddress": null,
+     "mtu": null,
+     "ovsBridge": null,
+     "status": "in-sync"
+    },
+    {
+     "trafficType": "live-migration",
+     "vlanId": 30,
+     "interfaceName": "hvmup3.30",
+     "ipAddress": "192.0.2.3",
+     "mtu": null,
+     "ovsBridge": null,
+     "status": "in-sync"
+    }
+   ],
+   "uplinks": [
+    {
+     "serverId": 4,
+     "nic1": "ens39",
+     "nic2": "ens40",
+     "syncStatus": "in-sync"
+    },
+    {
+     "serverId": 5,
+     "nic1": "ens39",
+     "nic2": "ens40",
+     "syncStatus": "in-sync"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "vs-nfs",
+   "baseType": "general",
+   "bondMode": "802.3ad",
+   "bridgeMode": "linux-bridge",
+   "bridgeName": "hvmbr4",
+   "uplinkName": "hvmup4",
+   "mtu": 9000,
+   "status": "available",
+   "lacpRate": "fast",
+   "transmitHashPolicy": "layer3+4",
+   "segments": [
+    {
+     "trafficType": "data-nfs",
+     "vlanId": 40,
+     "interfaceName": "hvmup4.40",
+     "ipAddress": "192.0.2.4",
+     "mtu": null,
+     "ovsBridge": null,
+     "status": "in-sync"
+    }
+   ],
+   "uplinks": [
+    {
+     "serverId": 4,
+     "nic1": "ens41",
+     "nic2": "ens42",
+     "syncStatus": "in-sync"
+    },
+    {
+     "serverId": 5,
+     "nic1": "ens41",
+     "nic2": "ens42",
+     "syncStatus": "in-sync"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "name": "vs0",
+   "baseType": "general",
+   "bondMode": null,
+   "bridgeMode": "linux-bridge",
+   "bridgeName": "hvmbr0",
+   "uplinkName": "hvmup0",
+   "mtu": 1500,
+   "status": "available",
+   "lacpRate": null,
+   "transmitHashPolicy": null,
+   "segments": [
+    {
+     "trafficType": "management",
+     "vlanId": null,
+     "interfaceName": "ens34",
+     "ipAddress": "192.0.2.1",
+     "mtu": 1500,
+     "ovsBridge": null,
+     "status": "in-sync"
+    },
+    {
+     "trafficType": "vm",
+     "vlanId": null,
+     "interfaceName": "ens34",
+     "ipAddress": null,
+     "mtu": 1500,
+     "ovsBridge": null,
+     "status": "in-sync"
+    }
+   ],
+   "uplinks": [
+    {
+     "serverId": 4,
+     "nic1": "ens34",
+     "nic2": null,
+     "syncStatus": "in-sync"
+    },
+    {
+     "serverId": 5,
+     "nic1": "ens34",
+     "nic2": null,
+     "syncStatus": "in-sync"
+    }
+   ]
+  }
+ ],
+ "virtualSwitchesAvailable": true,
+ "vms": [
+  {
+   "id": 47,
+   "name": "net-app-01",
+   "hostId": 4,
+   "powerState": "on",
+   "nics": [
+    {
+     "name": "net0",
+     "type": "virtio",
+     "mac": "02:00:00:00:00:22",
+     "ip": null,
+     "displayOrder": 0,
+     "networkId": 2,
+     "networkName": "App (VLAN 101)",
+     "vlanId": 101
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "name": "net-db-01",
+   "hostId": 5,
+   "powerState": "on",
+   "nics": [
+    {
+     "name": "net0",
+     "type": "virtio",
+     "mac": "02:00:00:00:00:23",
+     "ip": null,
+     "displayOrder": 0,
+     "networkId": 3,
+     "networkName": "Database (VLAN 102)",
+     "vlanId": 102
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "name": "net-edge-01",
+   "hostId": 4,
+   "powerState": "on",
+   "nics": [
+    {
+     "name": "net0",
+     "type": "virtio",
+     "mac": "02:00:00:00:00:24",
+     "ip": null,
+     "displayOrder": 0,
+     "networkId": 4,
+     "networkName": "DMZ (VLAN 103)",
+     "vlanId": 103
+    },
+    {
+     "name": "net1",
+     "type": "virtio",
+     "mac": "02:00:00:00:00:25",
+     "ip": null,
+     "displayOrder": 1,
+     "networkId": 2,
+     "networkName": "App (VLAN 101)",
+     "vlanId": 101
+    }
+   ]
+  }
+ ],
+ "truncated": false
+}

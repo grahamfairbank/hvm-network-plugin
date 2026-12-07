@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HVM Network Topology">
+  <rect x="24" y="4" width="16" height="12" rx="2" fill="#01a982"/>
+  <path d="M32 16v10M12 26h40M12 26v10M32 26v10M52 26v10" stroke="#425563" stroke-width="3" fill="none"/>
+  <rect x="4" y="36" width="16" height="12" rx="2" fill="#425563"/>
+  <rect x="24" y="36" width="16" height="12" rx="2" fill="#425563"/>
+  <rect x="44" y="36" width="16" height="12" rx="2" fill="#425563"/>
+  <path d="M12 48v8M32 48v8M52 48v8" stroke="#01a982" stroke-width="3"/>
+</svg>

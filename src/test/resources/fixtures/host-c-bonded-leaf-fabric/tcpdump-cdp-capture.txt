@@ -1,0 +1,12 @@
+tcpdump: listening on ens40, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+23:06:54.501075 CDPv2, ttl: 120s, checksum: 0xca12 (unverified), length 141
+	Device-ID (0x01), value length: 6 bytes: 'leaf-b'
+	Address (0x02), value length: 13 bytes: IPv4 (1) 192.0.2.1
+	Port-ID (0x03), value length: 20 bytes: 'peer-1 vs-data member'
+	Capability (0x04), value length: 4 bytes: (0x00000018): L2 Switch, L3 capable
+	Version String (0x05), value length: 59 bytes: 
+	  HVM lab virtual leaf switch (Linux bridge, isolated fabric)
+	Platform (0x06), value length: 11 bytes: 'hvmnet-leaf'
+1 packet captured
+1 packet received by filter
+0 packets dropped by kernel
